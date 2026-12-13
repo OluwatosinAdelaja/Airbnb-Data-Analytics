@@ -170,6 +170,13 @@ Airbnb-Data-Analytics/
     └── [Airbnb_KPI_Definition_Sheet.xlsx]
 ```
 
+## Power BI Dashboard
+
+The interactive Power BI dashboard for this project can be accessed below:
+
+[View / Download Airbnb Power BI Dashboard](https://drive.google.com/file/d/1YXUsNV_xSfOjBQbrr4lIRbiK8OK2idq0/view?usp=sharing)
+
+Hosted on Google Drive.
 
 ## Conclusion
 
